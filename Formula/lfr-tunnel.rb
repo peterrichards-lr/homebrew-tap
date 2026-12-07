@@ -1,28 +1,28 @@
 class LfrTunnel < Formula
   desc "Secure HTTPS tunnel client for Liferay Sales Engineering team"
   homepage "https://github.com/peterrichards-lr/lfr-tunnel"
-  version "1.52.15"
+  version "1.52.16"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.15/lfr-tunnel-darwin-arm64"
-      sha256 "796cb244394e18cc32e09a9b5e261a24d4d53d38c64bb8fbb8d30e913e7ac707"
+      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.16/lfr-tunnel-darwin-arm64"
+      sha256 "e27e18482bce78c9dcc08a6e4b58c5c5c04acd90659a824e65e3a57a4eddae25"
     end
     on_intel do
-      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.15/lfr-tunnel-darwin-amd64"
-      sha256 "31d16aac9d5c85c87d6f3a12038ac94c1e7ca3136d5317bb706f6cc12a522b94"
+      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.16/lfr-tunnel-darwin-amd64"
+      sha256 "aaae3ec03b5672cc1af7717e670c6acad232cff75af69bade6bf6e77e896ef99"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.15/lfr-tunnel-linux-arm64"
-      sha256 "7f47d9a65e6705f0d8e793720cb04762fbb034f26334e9d46b2975a9523ee8f0"
+      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.16/lfr-tunnel-linux-arm64"
+      sha256 "2e7b235ad36cefb8105ee1ff2eadb145675f30ecee5b6f2e5266a39a3cec559e"
     end
     on_intel do
-      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.15/lfr-tunnel-linux-amd64"
-      sha256 "7e05e894ceca9fda4cb74755d9cfdb15164acdd5732bf21f249eb4039fd43a74"
+      url "https://github.com/peterrichards-lr/lfr-tunnel/releases/download/v1.52.16/lfr-tunnel-linux-amd64"
+      sha256 "bd0186bde78a5e9c52afbfa82f4f37ea5ed174c0b21f5077b296d01ee911ff00"
     end
   end
 
