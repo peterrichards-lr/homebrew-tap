@@ -1,8 +1,8 @@
 class LcpSqlFetch < Formula
   desc "A tool that executes local SQL scripts on a Liferay Cloud database via lcp shell and downloads the results."
   homepage "https://github.com/peterrichards-lr/lcp-sql-fetch"
-  url "https://github.com/peterrichards-lr/lcp-sql-fetch/archive/refs/tags/v1.0.3.tar.gz"
-  sha256 "5e3fa15fa0a6cf8866b506c0acad901bcdc64b7148260a255aab8f60f5119cd9"
+  url "https://github.com/peterrichards-lr/lcp-sql-fetch/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "e4ce42eff0aca1f881501cc656f81ea90f0a7c7c14993e8cad1cfbda5acd5e22"
   license "MIT"
 
   depends_on "rust" => :build
